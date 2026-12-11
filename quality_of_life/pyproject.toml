@@ -1,0 +1,15 @@
+[project]
+name = "quality_of_life"
+version = "2.0"
+authors = [{ name = "masterxxstabs" }]
+description = """\
+Small quality of life additions. Ammo and health vending machines get a BL3 style alt-use prompt \
+that refills everything in one press, and Moxxi will upgrade the weapon you're holding one level \
+at a time - for a price that rises with every upgrade.\
+"""
+
+[tool.sdkmod]
+name = "Quality of Life"
+license = { name = "MIT", url = "https://choosealicense.com/licenses/mit/" }
+coop_support = "HostOnly"
+supported_games = ["BL2", "TPS", "AoDK"]

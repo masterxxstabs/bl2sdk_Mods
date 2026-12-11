@@ -128,7 +128,8 @@ You are free to use any of my mods as resource for your mods.
 - Imgui python bindings as a mod for bl2/tps.
 - The source of the ``pyd_imgui.pyd`` is available [here](https://github.com/juso40/pydImgui)
 
-### [QualityOfLife](QualityOfLife)
+### [Quality of Life](quality_of_life)
+- Requires the current [mod manager](https://github.com/bl-sdk/willow2-mod-manager) (v3.8+), install `quality_of_life.sdkmod` into `sdk_mods`.
 - BL3 style alt-use on ammo and health vending machines: refill everything with one button press.
 - Moxxi upgrades the weapon you're holding by one level at a time, for a price that rises with every upgrade.
 
